@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b6e4f"><title>Béisbol Score</title>
+<link rel="manifest" href="manifest.json"><link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="style.css"></head>
+<body><header><b>⚾ Béisbol Score</b><span id="saved"></span><button data-a="theme" aria-label="Tema">◐</button></header>
+<main id="app"></main>
+<nav><button data-v="home">Inicio</button><button data-v="new">Nuevo</button><button data-v="teams">Equipos</button><button data-v="hist">Historial</button></nav>
+<div id="modal" hidden></div><div id="toast" hidden></div>
+<script src="engine.js"></script><script src="app.js"></script>
+<script>if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{})</script>
+</body></html>
